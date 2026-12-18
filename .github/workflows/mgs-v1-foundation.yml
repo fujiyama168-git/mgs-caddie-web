@@ -17,7 +17,5 @@ jobs:
           node-version: "20"
       - name: Syntax check patched ESM bundles
         run: |
-          node --input-type=module --check < assets/mgs-v1-core.js
-          node --input-type=module --check < assets/store-BjDoKEky.js
-          node --input-type=module --check < assets/strategy-DKwdk79U.js
+          for f in assets/*.js; do node --input-type=module --check < "$f"; done
       - run: node tests/mgs-v1-foundation.test.mjs

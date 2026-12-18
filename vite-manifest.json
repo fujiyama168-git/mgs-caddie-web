@@ -11,12 +11,15 @@
     "file": "assets/playerModelStore-b1f1KIsf.js",
     "name": "playerModelStore"
   },
+  "_shotLog-DACnsKti.js": {
+    "file": "assets/shotLog-DACnsKti.js",
+    "name": "shotLog"
+  },
   "_store-BjDoKEky.js": {
     "file": "assets/store-BjDoKEky.js",
     "name": "store",
     "imports": [
-      "_jsx-runtime-BbMigFPA.js",
-      "_mgs-v1-core.js"
+      "_jsx-runtime-BbMigFPA.js"
     ]
   },
   "_store-DhnBLpeF.js": {
@@ -26,19 +29,19 @@
       "_store-BjDoKEky.js"
     ]
   },
-  "_styles-BjHH01aa.js": {
-    "file": "assets/styles-BjHH01aa.js",
+  "_styles-CR5BpYyL.js": {
+    "file": "assets/styles-CR5BpYyL.js",
     "name": "styles",
     "css": [
-      "assets/styles-C_310pAR.css"
+      "assets/styles-zrz6FcPm.css"
     ]
   },
-  "_styles-C_310pAR.css": {
-    "file": "assets/styles-C_310pAR.css",
-    "src": "_styles-C_310pAR.css"
+  "_styles-zrz6FcPm.css": {
+    "file": "assets/styles-zrz6FcPm.css",
+    "src": "_styles-zrz6FcPm.css"
   },
   "cid-review.html": {
-    "file": "assets/cidReview-BDsbHX1z.js",
+    "file": "assets/cidReview-CplszamL.js",
     "name": "cidReview",
     "src": "cid-review.html",
     "isEntry": true,
@@ -51,28 +54,28 @@
     ]
   },
   "course-selection.html": {
-    "file": "assets/courseSelection-Epb2YYmC.js",
+    "file": "assets/courseSelection-CpWRwIWA.js",
     "name": "courseSelection",
     "src": "course-selection.html",
     "isEntry": true,
     "imports": [
       "_jsx-runtime-BbMigFPA.js",
       "_store-BjDoKEky.js",
-      "_styles-BjHH01aa.js"
+      "_styles-CR5BpYyL.js"
     ],
     "css": [
       "assets/courseSelection-BbMl5RM-.css"
     ]
   },
   "index.html": {
-    "file": "assets/home-DeA540ap.js",
+    "file": "assets/home-BdvgXl2J.js",
     "name": "home",
     "src": "index.html",
     "isEntry": true,
     "imports": [
       "_jsx-runtime-BbMigFPA.js",
       "_store-BjDoKEky.js",
-      "_styles-BjHH01aa.js"
+      "_styles-CR5BpYyL.js"
     ],
     "css": [
       "assets/home-ePeVRZZG.css"
@@ -93,36 +96,47 @@
     ]
   },
   "round-settings.html": {
-    "file": "assets/roundSettings-Cli9Z_8A.js",
+    "file": "assets/roundSettings-LVQiLqnI.js",
     "name": "roundSettings",
     "src": "round-settings.html",
     "isEntry": true,
     "imports": [
       "_jsx-runtime-BbMigFPA.js",
       "_store-BjDoKEky.js",
-      "_styles-BjHH01aa.js",
+      "_styles-CR5BpYyL.js",
       "_store-DhnBLpeF.js"
     ],
     "css": [
       "assets/roundSettings-DXYCP3oY.css"
     ]
   },
+  "shot-log.html": {
+    "file": "assets/shotLog-DI1vartc.js",
+    "name": "shotLog",
+    "src": "shot-log.html",
+    "isEntry": true,
+    "imports": [
+      "_jsx-runtime-BbMigFPA.js",
+      "_store-BjDoKEky.js",
+      "_shotLog-DACnsKti.js"
+    ],
+    "css": [
+      "assets/shotLog-C3rcRvza.css"
+    ]
+  },
   "strategy.html": {
-    "file": "assets/strategy-DKwdk79U.js",
+    "file": "assets/strategy-BXafqHCJ.js",
     "name": "strategy",
     "src": "strategy.html",
     "isEntry": true,
     "imports": [
       "_jsx-runtime-BbMigFPA.js",
       "_store-BjDoKEky.js",
-      "_styles-BjHH01aa.js",
+      "_styles-CR5BpYyL.js",
       "_store-DhnBLpeF.js",
       "_elevationReview-DX4KujPI.js",
-      "_playerModelStore-b1f1KIsf.js"
+      "_playerModelStore-b1f1KIsf.js",
+      "_shotLog-DACnsKti.js"
     ]
-  },
-  "_mgs-v1-core.js": {
-    "file": "assets/mgs-v1-core.js",
-    "name": "mgs-v1-core"
   }
 }

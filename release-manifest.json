@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "0.7.20-v1-foundation",
-  "androidVersionCode": 42,
-  "sourceFingerprint": "aec1ed1dcf150ffb5d6af3c40282709728f5f738a0f3b91e077ea48706e2176c",
-  "artifactFingerprint": "916063cd122a3477db2448a90b0b1ef80c8acccf9d871504640acd85e608bce6",
+  "version": "0.7.21",
+  "androidVersionCode": 43,
+  "sourceFingerprint": "9ffb87906ec5e0b54bc05cb6d01f45f830481c8feecdc32612d6966fda0690f9",
+  "artifactFingerprint": "9354a88a01c3c90f9bcf32bb0922eddace8df7b776d35b5c914ff10410b61d79",
   "features": [
     "home-course-round-strategy-flow",
     "player-bag-management",
@@ -16,13 +16,13 @@
     "data-quality-disclosure",
     "tsurumai-west-old-reference-round",
     "cid-static-local-boundary",
+    "shot-log-gps-recording",
+    "remaining-distance-to-green",
     "mgs-v1-width-semantics",
     "mgs-v1-second-shot-intent",
     "mgs-v1-elevation-class-runtime",
     "mgs-v1-elevation-adjustment",
     "mgs-v1-foundation-regression"
   ],
-  "preparedAt": "2026-11-05T10:07:00+09:00",
-  "baselineCommit": "3aa39e4116da169c475218c791d7463439ac14b4",
-  "implementationBranch": "mgs-v1-foundation-20261105"
+  "preparedAt": "2026-12-18T04:06:15.554010+00:00"
 }
