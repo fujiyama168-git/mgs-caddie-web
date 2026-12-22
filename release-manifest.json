@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "0.7.22",
-  "androidVersionCode": 44,
-  "sourceFingerprint": "7893550581e7a09f29268296f4638ac7fb8bca28aa9990cde43c420e38e6c89f",
-  "artifactFingerprint": "b3a34b2efc5a5d20e05ac79bf79d5446fb62146c20f34e9bbf1a1dcc40993872",
+  "version": "0.7.23",
+  "androidVersionCode": 45,
+  "sourceFingerprint": "1abaf5e5583c7195b4ff4e55581d371ed24f744e3e474e10c34547e183f99da1",
+  "artifactFingerprint": "9720e6b4ecc98960fbc12fad431ba815cd638ae41df1b5ce66b085e849fd6e19",
   "features": [
     "home-course-round-strategy-flow",
     "player-bag-management",
@@ -25,5 +25,5 @@
     "mgs-v1-foundation-regression",
     "gc-segment-elevation-reference"
   ],
-  "preparedAt": "2026-12-22T02:42:19.673200+00:00"
+  "preparedAt": "2026-12-22T03:06:36.216072+00:00"
 }

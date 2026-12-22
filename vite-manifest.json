@@ -29,16 +29,16 @@
       "_jsx-runtime-BbMigFPA.js"
     ]
   },
-  "_styles-CAyU7-PG.js": {
-    "file": "assets/styles-CAyU7-PG.js",
+  "_styles-CVY9tk-o.css": {
+    "file": "assets/styles-CVY9tk-o.css",
+    "src": "_styles-CVY9tk-o.css"
+  },
+  "_styles-Ci2-A0Oy.js": {
+    "file": "assets/styles-Ci2-A0Oy.js",
     "name": "styles",
     "css": [
       "assets/styles-CVY9tk-o.css"
     ]
-  },
-  "_styles-CVY9tk-o.css": {
-    "file": "assets/styles-CVY9tk-o.css",
-    "src": "_styles-CVY9tk-o.css"
   },
   "cid-review.html": {
     "file": "assets/cidReview-CplszamL.js",
@@ -54,28 +54,28 @@
     ]
   },
   "course-selection.html": {
-    "file": "assets/courseSelection-DoNeov2D.js",
+    "file": "assets/courseSelection-DgUeTAmo.js",
     "name": "courseSelection",
     "src": "course-selection.html",
     "isEntry": true,
     "imports": [
       "_jsx-runtime-BbMigFPA.js",
       "_store-DxR-bBBM.js",
-      "_styles-CAyU7-PG.js"
+      "_styles-Ci2-A0Oy.js"
     ],
     "css": [
       "assets/courseSelection-BbMl5RM-.css"
     ]
   },
   "index.html": {
-    "file": "assets/home-B-QUwkin.js",
+    "file": "assets/home-Bizfw4pn.js",
     "name": "home",
     "src": "index.html",
     "isEntry": true,
     "imports": [
       "_jsx-runtime-BbMigFPA.js",
       "_store-DxR-bBBM.js",
-      "_styles-CAyU7-PG.js"
+      "_styles-Ci2-A0Oy.js"
     ],
     "css": [
       "assets/home-ePeVRZZG.css"
@@ -96,14 +96,14 @@
     ]
   },
   "round-settings.html": {
-    "file": "assets/roundSettings-BGI6Tcyi.js",
+    "file": "assets/roundSettings-Dp86_IWc.js",
     "name": "roundSettings",
     "src": "round-settings.html",
     "isEntry": true,
     "imports": [
       "_jsx-runtime-BbMigFPA.js",
       "_store-DxR-bBBM.js",
-      "_styles-CAyU7-PG.js",
+      "_styles-Ci2-A0Oy.js",
       "_store-DYSibkWo.js"
     ],
     "css": [
@@ -124,19 +124,34 @@
       "assets/shotLog-C3rcRvza.css"
     ]
   },
+  "src/gcRelief.ts": {
+    "file": "assets/gcRelief-YZAbZkcz.js",
+    "name": "gcRelief",
+    "src": "src/gcRelief.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "strategy.html"
+    ]
+  },
   "strategy.html": {
-    "file": "assets/strategy-N1uCg3__.js",
+    "file": "assets/strategy-BYb7P_tR.js",
     "name": "strategy",
     "src": "strategy.html",
     "isEntry": true,
     "imports": [
       "_jsx-runtime-BbMigFPA.js",
       "_store-DxR-bBBM.js",
-      "_styles-CAyU7-PG.js",
+      "_styles-Ci2-A0Oy.js",
       "_store-DYSibkWo.js",
       "_elevationReview-DX4KujPI.js",
       "_playerModelStore-b1f1KIsf.js",
       "_shotLog-DACnsKti.js"
+    ],
+    "dynamicImports": [
+      "src/gcRelief.ts"
+    ],
+    "css": [
+      "assets/strategy-CXaEwHu2.css"
     ]
   }
 }
