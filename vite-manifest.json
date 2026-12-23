@@ -29,8 +29,8 @@
       "_jsx-runtime-BbMigFPA.js"
     ]
   },
-  "_styles-CFg8qAiI.js": {
-    "file": "assets/styles-CFg8qAiI.js",
+  "_styles-CGRBhLNl.js": {
+    "file": "assets/styles-CGRBhLNl.js",
     "name": "styles",
     "css": [
       "assets/styles-CVY9tk-o.css"
@@ -54,28 +54,28 @@
     ]
   },
   "course-selection.html": {
-    "file": "assets/courseSelection-CxPCM5BH.js",
+    "file": "assets/courseSelection-z2hiRquE.js",
     "name": "courseSelection",
     "src": "course-selection.html",
     "isEntry": true,
     "imports": [
       "_jsx-runtime-BbMigFPA.js",
       "_store-DxR-bBBM.js",
-      "_styles-CFg8qAiI.js"
+      "_styles-CGRBhLNl.js"
     ],
     "css": [
       "assets/courseSelection-BbMl5RM-.css"
     ]
   },
   "index.html": {
-    "file": "assets/home-Cegc2b4w.js",
+    "file": "assets/home-BFac3MYV.js",
     "name": "home",
     "src": "index.html",
     "isEntry": true,
     "imports": [
       "_jsx-runtime-BbMigFPA.js",
       "_store-DxR-bBBM.js",
-      "_styles-CFg8qAiI.js"
+      "_styles-CGRBhLNl.js"
     ],
     "css": [
       "assets/home-ePeVRZZG.css"
@@ -96,14 +96,14 @@
     ]
   },
   "round-settings.html": {
-    "file": "assets/roundSettings-RWvMS2SS.js",
+    "file": "assets/roundSettings-2a9erpJN.js",
     "name": "roundSettings",
     "src": "round-settings.html",
     "isEntry": true,
     "imports": [
       "_jsx-runtime-BbMigFPA.js",
       "_store-DxR-bBBM.js",
-      "_styles-CFg8qAiI.js",
+      "_styles-CGRBhLNl.js",
       "_store-DYSibkWo.js"
     ],
     "css": [
@@ -125,7 +125,7 @@
     ]
   },
   "src/gcRelief.ts": {
-    "file": "assets/gcRelief-B4Avi0mT.js",
+    "file": "assets/gcRelief-Duzpf0di.js",
     "name": "gcRelief",
     "src": "src/gcRelief.ts",
     "isDynamicEntry": true,
@@ -134,14 +134,14 @@
     ]
   },
   "strategy.html": {
-    "file": "assets/strategy-DPvD5Efi.js",
+    "file": "assets/strategy-BKldL94Y.js",
     "name": "strategy",
     "src": "strategy.html",
     "isEntry": true,
     "imports": [
       "_jsx-runtime-BbMigFPA.js",
       "_store-DxR-bBBM.js",
-      "_styles-CFg8qAiI.js",
+      "_styles-CGRBhLNl.js",
       "_store-DYSibkWo.js",
       "_elevationReview-DX4KujPI.js",
       "_playerModelStore-b1f1KIsf.js",
@@ -151,7 +151,7 @@
       "src/gcRelief.ts"
     ],
     "css": [
-      "assets/strategy-WBpj6Mwh.css"
+      "assets/strategy-CIQ4EbOU.css"
     ]
   }
 }
